@@ -35,6 +35,10 @@ def check(page, url, theme, width):
     page.emulate_media(color_scheme=theme)
     page.set_viewport_size({"width": width, "height": 600})
     page.goto(url)
+    for link in ["/privacy/", "/accessibility/", "/experiments/"]:
+        target = page.locator(f'footer a[href="{link}"]')
+        assert target.count() == 1 and target.is_visible(), (label, link)
+        assert (ROOT / link.strip("/") / "index.html").is_file(), link
     page.evaluate("document.fonts.ready")
     page.keyboard.press("Tab")
     assert page.locator(".skip-link:focus").count(), label
