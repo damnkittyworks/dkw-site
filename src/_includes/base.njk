@@ -10,7 +10,7 @@
   <body>
     <a class="skip-link" href="#content">Skip to content</a>
     {% include "header.njk" %}
-    <main id="content" class="site-main site-container">
+    <main id="content" tabindex="-1" class="site-main site-container">
       {{ content | safe }}
     </main>
     {% include "footer.njk" %}

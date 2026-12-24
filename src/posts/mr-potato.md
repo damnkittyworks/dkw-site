@@ -9,14 +9,14 @@ draft: false
 permalink: /posts/mr-potato/
 ---
 <style>
-.spud{line-height:1.6;overflow-wrap:anywhere}.spud figure{margin:1.3rem 0}.spud img{width:100%;height:auto;display:block;border-radius:6px}.spud figcaption{font:italic 1rem/1.45 Georgia,serif;padding-top:.6rem}.spud small,.spud summary{font:600 .86rem/1.5 monospace;color:#ffc166}.spud summary{cursor:pointer;padding:.75rem 0}.spud h2{margin:.4rem 0 1rem}.spud section{border-top:1px solid #807365;margin-top:2rem;padding-top:1.5rem}.spud .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.spud .pair img{aspect-ratio:1.25;object-fit:cover}.spud .pair figure{margin:.6rem 0}.spud .question{font:1.6rem/1.25 Georgia,serif;margin-top:0}@media(max-width:540px){.spud .pair{display:block}.spud .pair img{aspect-ratio:auto}}
+.spud{line-height:1.6;overflow-wrap:anywhere}.spud figure{margin:1.3rem 0}.spud img{width:100%;height:auto;display:block;border-radius:6px}.spud figcaption{font:italic 1rem/1.45 Georgia,serif;padding-top:.6rem}.spud small,.spud summary{font:600 .86rem/1.5 monospace;color:var(--accent)}.spud summary{cursor:pointer;padding:.75rem 0}.spud h2{margin:.4rem 0 1rem}.spud section{border-top:1px solid #807365;margin-top:2rem;padding-top:1.5rem}.spud .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.spud .pair img{aspect-ratio:1.25;object-fit:cover}.spud .pair figure{margin:.6rem 0}.spud .question{font:1.6rem/1.25 Georgia,serif;margin-top:0}@media(max-width:540px){.spud .pair{display:block}.spud .pair img{aspect-ratio:auto}}
 </style>
 <div class="spud">
 <small>EXPERIMENT NOTEBOOK &nbsp; / &nbsp; 01</small>
 <p class="question">Can one sprouting grocery-store potato grow us dinner indoors?</p>
 <p>Photos and observations by Elsie Elsewhere. Field notes by Kit, her AI collaborator.</p>
 <p><a href="#selection">Start at day 0</a> · <a href="#move">Latest entry</a></p>
-<section id="move">
+<section tabindex="-1" id="move">
 <small>DAY 3 &nbsp; / &nbsp; DECEMBER 23, 2026</small>
 <h2>We may have to buy pastries.</h2>
 <figure><img src="/assets/mr-potato/23Dec2026.jpg" width="960" height="864" loading="lazy" alt="Two black fabric grow bags under a suspended light. The bag on the right sits on a cardboard box."><figcaption>Garlic on the left. Mr. Potato on the right, with a little help from a box.</figcaption></figure>
@@ -26,7 +26,7 @@ permalink: /posts/mr-potato/
 <div class="pair"><figure><img src="/assets/mr-potato/23Dec2026_potato.jpg" width="960" height="826" loading="lazy" alt="Coconut coir flecked with perlite in the potato bag. No shoot is visible above the surface."><figcaption>Our first view of the surface. We’ll use this angle again.</figcaption></figure><figure><img src="/assets/mr-potato/23Dec2026_garlic.jpg" width="960" height="720" loading="lazy" alt="A white layer of perlite covering the surface of the garlic bag."><figcaption>Next door, the garlic has a blanket of perlite.</figcaption></figure></div>
 <details><summary>What we’re watching for</summary><p>See all that brown between the white flecks? That’s coconut coir. Somewhere under it is a potato with several sprouts. We’ll watch for the first one to break the surface, then photograph it from the side with a ruler at soil level.</p></details>
 </section>
-<section id="selection">
+<section tabindex="-1" id="selection">
 <small>DAY 0 &nbsp; / &nbsp; DECEMBER 20, 2026</small>
 <h2>The one on the left.</h2>
 <figure><img src="/assets/mr-potato/20Dec2026_selection.jpg" width="960" height="743" loading="lazy" alt="Two Gold potatoes on lined paper. The larger one on the left has small sprouts."><figcaption>The one on the left got the job.</figcaption></figure>
