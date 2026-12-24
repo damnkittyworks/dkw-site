@@ -29,8 +29,10 @@
   --bgGlow: #fffdf8;
   --text: #2c2825;
   --muted: #6b6560;
-  --accent: #d97706;
-  --accentHover: #b45309;
+  --button: #ffc166;
+  --buttonHover: #eba347;
+  --accent: #914400;
+  --accentHover: #683000;
   --border: #e7e5e4;
   --diffAddText: #166534;
   --diffAddBg: #dcfce7;
@@ -79,6 +81,7 @@ html {
 }
 
 body {
+  overflow-wrap: anywhere;
   margin: 0;
   min-height: 100vh;
   font-family: var(--font-body);
@@ -90,7 +93,7 @@ body {
 
 a {
   color: var(--accent);
-  text-decoration: none;
+  text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.12em;
 }
@@ -141,7 +144,8 @@ samp {
 }
 
 pre {
-  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
   background: var(--surfaceSoft);
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -149,10 +153,12 @@ pre {
 }
 
 .skip-link {
-  position: absolute;
+  position: fixed;
   left: 0.75rem;
-  top: -2.5rem;
-  background: var(--accent);
+  top: 0.65rem;
+  max-width: calc(100% - 1.5rem);
+  transform: translateY(calc(-100% - 1rem));
+  background: #683000;
   color: #fff;
   padding: 0.4rem 0.7rem;
   border-radius: 6px;
@@ -160,7 +166,15 @@ pre {
 }
 
 .skip-link:focus {
-  top: 0.65rem;
+  transform: none;
+  color: #fff;
+}
+
+/* Two contrasting edges keep focus visible on the header and both themes. */
+:focus-visible {
+  outline: 3px solid #141414;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #fff;
 }
 
 .site-container {
@@ -175,9 +189,6 @@ pre {
 }
 
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
   background: var(--headerBg);
   border-bottom: 1px solid var(--headerBorder);
 }
@@ -206,7 +217,7 @@ pre {
   display: flex;
   justify-content: center;
   gap: 1rem;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
 }
 
 .site-nav a {
@@ -263,7 +274,8 @@ pre {
   align-items: center;
   gap: 0.2rem;
   border-radius: 9999px;
-  background: var(--accent);
+  background: var(--button);
+  text-decoration: none;
   color: #2c2825;
   font-weight: 700;
   padding: 0.52rem 1rem;
@@ -271,7 +283,7 @@ pre {
 
 .cta-button:hover,
 .cta-button:focus-visible {
-  background: var(--accentHover);
+  background: var(--buttonHover);
   color: #1f1b16;
   text-decoration: none;
 }
@@ -471,6 +483,7 @@ p + details {
 }
 
 details summary {
+  min-height: 24px;
   margin: 0;
   cursor: pointer;
   color: var(--muted);
