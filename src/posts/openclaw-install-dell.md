@@ -10,11 +10,11 @@ permalink: /posts/openclaw-install-dell/
 ---
 
 {% details "What changed?" %}
-### June 28, 2026
+## June 28, 2026
 Added a status update: OpenClaw is installed, but I’m parking the experiment for now until I have a clearer use case.
-### March 8, 2026
+## March 8, 2026
 Documented the initial OpenClaw install.
-### March 7, 2026
+## March 7, 2026
 Created the post, defined the goal and setup, and logged the first-day context.
 {% enddetails %}
 
@@ -44,7 +44,7 @@ I asked ChatGPT to help me go through the OpenClaw documentation. I don’t have
 First, I configured the guest network on my Wi-Fi. When ChatGPT suggested that, I was confused. Isn’t guest Wi-Fi just open and insecure? Turns out that’s not necessarily true on a home router. A guest network can actually be more secure because it isolates the OpenClaw laptop from the rest of my network. That made a lot of sense once I understood it.
 
 {% details "Nice read on guest Wi-Fi" %}
-The Dong Knows Tech website has a page about guest Wi-Fi if you'd like more info: <https://dongknows.com/guest-wi-fi-networking-and-iot-devices/>
+Read [Dong Knows Tech’s guide to guest Wi-Fi](https://dongknows.com/guest-wi-fi-networking-and-iot-devices/).
 {% enddetails %}
 
 Next, I downloaded Ubuntu 24.04.4 LTS instead of the newer 25.10 release. The reasoning was simple: LTS versions usually need less maintenance. That matters because I really don’t want to be hands-on with updates on this laptop.
@@ -77,7 +77,7 @@ sudo apt install -y git curl ca-certificates
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo bash -
 sudo apt install -y nodejs
 ```
-6.	Installed Chrome following the instructions on the browser troubleshooting page <https://docs.openclaw.ai/tools/browser-linux-troubleshooting>
+6.	Installed Chrome following the instructions on the [browser troubleshooting page](https://docs.openclaw.ai/tools/browser-linux-troubleshooting)
 7.	Turned off Automatic Suspend in Settings → Power so OpenClaw can run 24/7
 8.	Created a non-admin user with no sudo permissions. I’m calling mine ocbot. Name yours whatever you want.
 
@@ -85,7 +85,7 @@ Then I rebooted and logged in as ocbot.
 
 From there, I:
 1.	Opened Chrome and went through the Autofill, Passwords, and Privacy settings. I turned off autosave, unnecessary suggestions, and customized ads.
-2.	Opened Terminal and ran the OpenClaw install <https://docs.openclaw.ai/install>:
+2.	Opened Terminal and ran the [OpenClaw install](https://docs.openclaw.ai/install):
 ```bash
 curl -fsSL https://openclaw.ai/install.sh | bash
 ```
