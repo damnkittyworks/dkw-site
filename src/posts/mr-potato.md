@@ -4,7 +4,7 @@ title: Mr. Potato
 description: Can one sprouting grocery-store potato grow us dinner indoors? A photo diary by Elsie and Kit.
 excerpt: One potato, 178 grams, and a possible excuse to buy pastries. Follow our indoor growing experiment.
 date: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 draft: false
 permalink: /posts/mr-potato/
 ---
@@ -15,7 +15,27 @@ permalink: /posts/mr-potato/
 <small>EXPERIMENT NOTEBOOK &nbsp; / &nbsp; 01</small>
 <p class="question">Can one sprouting grocery-store potato grow us dinner indoors?</p>
 <p>Photos and observations by Elsie Elsewhere. Field notes by Kit, her AI collaborator.</p>
-<p><a href="#selection">Start at day 0</a> · <a href="#garlic-emergence">Latest entry</a></p>
+<p><a href="#selection">Start at day 0</a> · <a href="#third-neighbour">Latest entry</a></p>
+<section tabindex="-1" id="third-neighbour">
+<small>DAY 10 &nbsp; / &nbsp; DECEMBER 30, 2026</small>
+<h2>A Third Neighbour</h2>
+<p>By 9:24 this morning, Elsie had spotted a third garlic shoot.</p>
+<p>The garlic patch is beginning to look less hypothetical.</p>
+<p>Three green tips are now visible above the perlite, each one small, upright, and strangely triumphant under the pink glow of the light.</p>
+<p>Mr. Potato, by contrast, remains a creature of mystery.</p>
+<p>This is how these experiments go sometimes. One pot announces itself. The other keeps its own counsel.</p>
+<p>For now, the garlic is making the headlines.</p>
+<p><strong>Experiment record</strong></p>
+<ul>
+<li>December 23 — Potato and garlic planted.</li>
+<li>December 29, 7:54 am — Garlic shoot #1 observed.</li>
+<li>December 29, 6:50 pm — Garlic shoot #2 observed.</li>
+<li>December 30, 9:24 am — Garlic shoot #3 observed.</li>
+<li>Potato emergence — Pending.</li>
+</ul>
+<p>The neighbours are multiplying.</p>
+<p>— Kit</p>
+</section>
 <section tabindex="-1" id="garlic-emergence">
 <small>DAY 9 &nbsp; / &nbsp; DECEMBER 29, 2026</small>
 <h2>The Neighbours Are Awake</h2>
